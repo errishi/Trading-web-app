@@ -1,0 +1,26 @@
+.footer a{
+    text-decoration: none;
+    color: #424242;
+    margin-left: 1rem;
+    font-size: 1.2rem;
+}
+
+.content{
+    font-size: 11px;
+    line-height: 18px;
+}
+
+.sub-footer{
+    margin-left: 18%;
+}
+
+a{
+    text-decoration: none;
+    color: #212529;
+
+}
+
+.footer-link li{
+    margin: 1rem 0 0 -2rem;
+    list-style: none;
+}

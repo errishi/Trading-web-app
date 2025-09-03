@@ -1,0 +1,47 @@
+.price {
+    font-size: 10px;
+    margin-left: -1.5em;
+    margin-bottom: 4.6rem;
+    width: 6rem;
+    margin-top: 5.8rem;
+    align-content: flex-end;
+}
+
+.priceImage {
+    width: 55%;
+}
+
+@media (width <=700px) {
+    .priceRow {
+        flex-direction: row;
+    }
+
+    .priceImage {
+        width: 100%;
+    }
+
+    .price {
+        font-size: 15px;
+        margin-left: 1.5em;
+        width: auto;
+        margin-top: 0.8rem;
+        align-content: flex-end;
+    }
+
+    .price-image {
+        flex-direction: column;
+    }
+
+    .font {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+}
+
+@media (700px < width < 1030px) {
+    .font {
+        font-size: 1.5rem;
+        width: 100%;
+        margin-left: 0.25rem;
+    }
+}

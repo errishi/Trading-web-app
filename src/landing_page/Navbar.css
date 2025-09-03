@@ -1,0 +1,32 @@
+.logo{
+    width: 100%;
+    height: 4.78rem;
+}
+
+.Nav{
+    background-color: #fff;
+    height: 4rem;
+}
+
+.mobile-nav{
+    background-color: #fff;
+    padding-top: -1rem;
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+}
+
+.nav-link{
+    margin-left: 40px;
+}
+
+@media (width <=770px) {
+    .Nav{
+        margin: -0.8rem 0.9rem 0.9rem 0;
+    }
+    
+    .mobile-nav{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}

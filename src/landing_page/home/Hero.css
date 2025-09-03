@@ -1,0 +1,11 @@
+@media (width <= 770px) {
+    .button{
+        width: 100%;
+    }
+}
+
+@media (width > 770px) {
+    .button{
+        width: 20%;
+    }
+}

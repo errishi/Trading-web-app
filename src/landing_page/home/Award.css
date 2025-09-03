@@ -1,0 +1,10 @@
+@media (width <= 770px) {
+    .image{
+        width: 100%;
+        margin: -6rem 0 3rem 0;
+    }
+    .imageHero{
+        width: 100%;
+        margin: -2rem 0 -4rem 0;
+    }
+}
