@@ -3,16 +3,16 @@ import "./Footer.css";
 
 function Footer() {
     return (
-        <footer className='bg-light p-5 pt-0'>
+        <footer className='bg-light p-lg-5 pt-lg-0'>
             <div className='container-fluid border-top'>
-                <div className="row mt-5 p-5">
-                    <div className="col-lg m-lg-2 col-sm-12">
+                <div className="row mt-5 mb-3 p-lg-5 ps-sm-3 mx-3 mx-lg-0">
+                    <div className="col-lg m-lg-2 col-sm-12 my-sm-3">
                         <div className='mb-4'>
                             <img src="images/logo.svg" alt="logo" className='w-50' />
                         </div>
-                        <p>&copy; 2010 - 2025, Zerodha Broking Ltd.
+                        <p className='col-sm-12'>&copy; 2010 - 2025, Zerodha Broking Ltd.
                             <br />All rights reserved.</p>
-                        <div className='footer'>
+                        <div className='footer col-sm-12'>
                             <a href=""><i class="fa-brands fa-x-twitter"></i></a>
                             <a href=""><i class="fa-brands fa-facebook"></i></a>
                             <a href=""><i class="fa-brands fa-instagram"></i></a>
@@ -25,7 +25,7 @@ function Footer() {
                             <a href=""><i class="fa-brands fa-telegram"></i></a>
                         </div>
                     </div>
-                    <div className="col-lg col-sm-12 ms-3">
+                    <div className="col-lg col-sm-12 ms-lg-3 mt-sm-3 my-5">
                         <h4>Account</h4>
                         <ul className='footer-link'>
                             <li>
@@ -54,7 +54,7 @@ function Footer() {
                             </li>
                         </ul>
                     </div>
-                    <div className="col-lg col-sm-12">
+                    <div className="col-lg col-sm-12 mt-sm-3">
                         <h4>Support</h4>
                         <ul className='footer-link'>
                             <li>
@@ -80,7 +80,7 @@ function Footer() {
                             </li>
                         </ul>
                     </div>
-                    <div className="col-lg col-sm-12">
+                    <div className="col-lg col-sm-12 mt-sm-3 my-5">
                         <h4>Company</h4>
                         <ul className='footer-link'>
                             <li>
@@ -106,7 +106,7 @@ function Footer() {
                             </li>
                         </ul>
                     </div>
-                    <div className="col-lg col-sm-12">
+                    <div className="col-lg col-sm-12 mt-sm-3">
                         <h4>Quick Links</h4>
                         <ul className='footer-link'>
                             <li>
@@ -133,7 +133,7 @@ function Footer() {
                         </ul>
                     </div>
                 </div>
-                <div className='content text-muted mb-lg-5 mb-sm-5 p-5 pb-0'>
+                <div className='content text-muted mb-lg-5 mb-sm-5 p-lg-5 pb-lg-0 px-1'>
                     <p>Zerodha Broking Ltd.: Member of NSE, BSE​ &​ MCX – SEBI Registration no.: INZ000031633 CDSL/NSDL: Depository services through Zerodha Broking Ltd. – SEBI Registration no.: IN-DP-431-2019 Commodity Trading through Zerodha Commodities Pvt. Ltd. MCX: 46025; SEBI Registration no.: INZ000038238 Registered Address: Zerodha Broking Ltd., #153/154, 4th Cross, Dollars Colony, Opp. Clarence Public School, J.P Nagar 4th Phase, Bengaluru - 560078, Karnataka, India. For any complaints pertaining to securities broking please write to complaints@zerodha.com, for DP related to dp@zerodha.com. Please ensure you carefully read the Risk Disclosure Document as prescribed by SEBI | ICF</p>
 
                     <p>Procedure to file a complaint on SEBI SCORES: Register on SCORES portal. Mandatory details for filing complaints on SCORES: Name, PAN, Address, Mobile Number, E-mail ID. Benefits: Effective Communication, Speedy redressal of the grievances</p>
