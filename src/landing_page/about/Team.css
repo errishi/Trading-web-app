@@ -2,3 +2,13 @@
     color: #387ED1;
     font-weight: 500;
 }
+
+.imageTeam{
+    width: 60%;
+}
+
+@media (width <=770px) {
+    .imageTeam{
+        width: 100%;
+    }
+}

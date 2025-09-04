@@ -4,7 +4,7 @@ import "./Team.css";
 
 function Hero() {
     return (
-        <div className='container p-lg-5'>
+        <div className='container p-lg-5 p-sm-0'>
             <div className="row m-auto p-lg-5">
                 <h2 className='fs-3 text-muted p-5 text-center border-bottom'>We pioneered the discount broking model in India. <br />
                     Now, we are breaking ground with our technology.</h2>
@@ -28,12 +28,12 @@ function Hero() {
                 <div className="row p-lg-5">
                     <h2 className='fs-3 text-muted text-center pb-5'>People</h2>
                     <div className="row">
-                        <div className="col text-center">
+                        <div className="col-lg-6 col-sm-12 text-center">
                             <img src="images/nithinKamath.jpg" alt="Nithin Kamath" className='rounded-circle w-75' />
                             <h5 className='mt-3'>Nithin Kamath</h5>
                             <p className='text-muted'>Founder, CEO</p>
                         </div>
-                        <div className="col p-5">
+                        <div className="col-lg-6 col-sm-12 p-lg-5 p-sm-2">
                             <p>Nithin bootstrapped and founded Zerodha in 2010 to overcome the hurdles he faced during his decade long stint as a trader. Today, Zerodha has changed the landscape of the Indian broking industry.</p>
 
                             <p>He is a member of the SEBI Secondary Market Advisory Committee (SMAC) and the Market Data Advisory Committee (MDAC).</p>
