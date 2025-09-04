@@ -7,7 +7,7 @@
     width: 60%;
 }
 
-@media (width <=770px) {
+@media (width <= 770px) {
     .imageTeam{
         width: 100%;
     }
