@@ -4,8 +4,8 @@ import "./Team.css";
 
 function Hero() {
     return (
-        <div className='container p-lg-5 p-sm-0'>
-            <div className="row m-auto p-lg-5">
+        <div className='container p-lg-5 pb-lg-0 p-sm-0'>
+            <div className="row m-auto p-lg-5 pt-lg-0">
                 <h2 className='fs-3 text-muted p-5 text-center border-bottom'>We pioneered the discount broking model in India. <br />
                     Now, we are breaking ground with our technology.</h2>
 
@@ -25,7 +25,7 @@ function Hero() {
                         <p>And yet, we are always up to something new every day. Catch up on the latest updates on our blog or see what the media is saying about us or learn more about our business and product philosophies.</p>
                     </div>
                 </div>
-                <div className="row p-lg-5">
+                <div className="row p-lg-5 pb-lg-0">
                     <h2 className='fs-3 text-muted text-center pb-5'>People</h2>
                     <div className="row">
                         <div className="col-lg-6 col-sm-12 text-center">
